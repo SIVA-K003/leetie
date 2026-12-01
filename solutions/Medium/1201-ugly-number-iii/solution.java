@@ -4,47 +4,42 @@
 // Tags     : Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle
 // Link     : https://leetcode.com/problems/ugly-number-iii/
 // Runtime  : 0 ms (beats 100%)
-// Memory   : 41976000 (beats 77%)
+// Memory   : 41680000 (beats 53%)
 // Language : java
 // Copyright: (c) 2026 SIVA-K003. All rights reserved.
 // Synced by: leetie
 // ──────────────────────────────────────────────────
 
 class Solution {
+    private long gcd(long x, long y) {
+        while (y != 0) {
+            long t = x % y;
+            x = y;
+            y = t;
+        }
+        return x;
+    }
+
+    private long lcm(long x, long y) {
+        return x / gcd(x, y) * y;
+    }
+
     public int nthUglyNumber(int n, int a, int b, int c) {
-        long low = 1, high = 2000000000L;
-        
-        long ab = lcm(a, b);
-        long bc = lcm(b, c);
-        long ac = lcm(a, c);
-        long abc = lcm(a, bc);
-        
-        while (low < high) {
-            long mid = low + (high - low) / 2;
-            long count = mid / a + mid / b + mid / c 
-                       - mid / ab - mid / bc - mid / ac 
-                       + mid / abc;
-            
-            if (count >= n) {
-                high = mid;
-            } else {
-                low = mid + 1;
-            }
+        long A = a, B = b, C = c;
+        long ab = lcm(A, B), bc = lcm(B, C), ac = lcm(A, C);
+        long abc = lcm(ab, C);
+
+        long lo = 1;
+        long hi = Math.min(2_000_000_000L, (long) n * Math.min(a, Math.min(b, c)));
+
+        while (lo < hi) {
+            long mid = lo + (hi - lo) / 2;
+            long cnt = mid / A + mid / B + mid / C
+                     - mid / ab - mid / bc - mid / ac
+                     + mid / abc;
+            if (cnt >= n) hi = mid;
+            else lo = mid + 1;
         }
-        
-        return (int) low;
-    }
-    
-    private long gcd(long a, long b) {
-        while (b != 0) {
-            long temp = b;
-            b = a % b;
-            a = temp;
-        }
-        return a;
-    }
-    
-    private long lcm(long a, long b) {
-        return (a * b) / gcd(a, b);
+        return (int) lo;
     }
 }
