@@ -1,0 +1,14 @@
+// ──────────────────────────────────────────────────
+// Problem  : 193. Valid Phone Numbers
+// Difficulty: Easy
+// Tags     : Shell
+// Link     : https://leetcode.com/problems/valid-phone-numbers/
+// Runtime  : 51 ms (beats 27%)
+// Memory   : 3452000 (beats 18%)
+// Language : bash
+// Copyright: (c) 2026 SIVA-K003. All rights reserved.
+// Synced by: leetie
+// ──────────────────────────────────────────────────
+
+# Read from the file file.txt and output all valid phone numbers to stdout.
+grep -E '^(\([0-9]{3}\) |[0-9]{3}-)[0-9]{3}-[0-9]{4}$' file.txt
