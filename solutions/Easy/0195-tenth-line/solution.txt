@@ -1,0 +1,14 @@
+// ──────────────────────────────────────────────────
+// Problem  : 195. Tenth Line
+// Difficulty: Easy
+// Tags     : Shell
+// Link     : https://leetcode.com/problems/tenth-line/
+// Runtime  : 14 ms (beats 81%)
+// Memory   : 3724000 (beats 80%)
+// Language : bash
+// Copyright: (c) 2026 SIVA-K003. All rights reserved.
+// Synced by: leetie
+// ──────────────────────────────────────────────────
+
+# Read from the file file.txt and output the tenth line to stdout.
+sed -n '10p' file.txt
