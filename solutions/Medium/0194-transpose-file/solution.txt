@@ -1,0 +1,31 @@
+// ──────────────────────────────────────────────────
+// Problem  : 194. Transpose File
+// Difficulty: Medium
+// Tags     : Shell
+// Link     : https://leetcode.com/problems/transpose-file/
+// Runtime  : 40 ms (beats 79%)
+// Memory   : 3856000 (beats 71%)
+// Language : bash
+// Copyright: (c) 2026 SIVA-K003. All rights reserved.
+// Synced by: leetie
+// ──────────────────────────────────────────────────
+
+awk '
+{
+    for (i = 1; i <= NF; i++) {
+        if (NR == 1) {
+            col[i] = $i
+        } else {
+            col[i] = col[i] " " $i
+        }
+    }
+    if (NF > max_cols) {
+        max_cols = NF
+    }
+}
+END {
+    for (i = 1; i <= max_cols; i++) {
+        print col[i]
+    }
+}
+' file.txt
