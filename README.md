@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 357 Solved
+## Progress Summary: 358 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -72,6 +72,7 @@
 | exclusive-time-of-functions | Exclusive Time of Functions | Medium | java | [Problem](https://leetcode.com/problems/exclusive-time-of-functions/) | [Solution](./solutions/Medium/0636-exclusive-time-of-functions/solution.java) |
 | fancy-sequence | Fancy Sequence | Hard | java | [Problem](https://leetcode.com/problems/fancy-sequence/) | [Solution](./solutions/Hard/1622-fancy-sequence/solution.java) |
 | find-all-duplicates-in-an-array | Find All Duplicates in an Array | Medium | java | [Problem](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | [Solution](./solutions/Medium/0442-find-all-duplicates-in-an-array/solution.java) |
+| find-all-groups-of-farmland | Find All Groups of Farmland | Medium | java | [Problem](https://leetcode.com/problems/find-all-groups-of-farmland/) | [Solution](./solutions/Medium/1992-find-all-groups-of-farmland/solution.java) |
 | find-all-numbers-disappeared-in-an-array | Find All Numbers Disappeared in an Array | Easy | java | [Problem](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | [Solution](./solutions/Easy/0448-find-all-numbers-disappeared-in-an-array/solution.java) |
 | find-greatest-common-divisor-of-array | Find Greatest Common Divisor of Array | Easy | java | [Problem](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | [Solution](./solutions/Easy/1979-find-greatest-common-divisor-of-array/solution.java) |
 | find-median-from-data-stream | Find Median from Data Stream | Hard | java | [Problem](https://leetcode.com/problems/find-median-from-data-stream/) | [Solution](./solutions/Hard/0295-find-median-from-data-stream/solution.java) |
