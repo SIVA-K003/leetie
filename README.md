@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 361 Solved
+## Progress Summary: 362 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -153,6 +153,7 @@
 | minimum-area-rectangle | Minimum Area Rectangle | Medium | java | [Problem](https://leetcode.com/problems/minimum-area-rectangle/) | [Solution](./solutions/Medium/0939-minimum-area-rectangle/solution.java) |
 | minimum-average-difference | Minimum Average Difference | Medium | java | [Problem](https://leetcode.com/problems/minimum-average-difference/) | [Solution](./solutions/Medium/2256-minimum-average-difference/solution.java) |
 | minimum-changes-to-make-k-semi-palindromes | Minimum Changes to Make K Semi-palindromes | Hard | java | [Problem](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | [Solution](./solutions/Hard/2911-minimum-changes-to-make-k-semi-palindromes/solution.java) |
+| minimum-cost-to-divide-array-into-subarrays | Minimum Cost to Divide Array Into Subarrays | Hard | java | [Problem](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | [Solution](./solutions/Hard/3500-minimum-cost-to-divide-array-into-subarrays/solution.java) |
 | minimum-increment-to-make-array-unique | Minimum Increment to Make Array Unique | Medium | java | [Problem](https://leetcode.com/problems/minimum-increment-to-make-array-unique/) | [Solution](./solutions/Medium/0945-minimum-increment-to-make-array-unique/solution.java) |
 | minimum-insertions-to-balance-a-parentheses-string | Minimum Insertions to Balance a Parentheses String | Medium | java | [Problem](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | [Solution](./solutions/Medium/1541-minimum-insertions-to-balance-a-parentheses-string/solution.java) |
 | minimum-moves-to-equal-array-elements | Minimum Moves to Equal Array Elements | Medium | java | [Problem](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [Solution](./solutions/Medium/0453-minimum-moves-to-equal-array-elements/solution.java) |
