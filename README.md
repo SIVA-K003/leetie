@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 366 Solved
+## Progress Summary: 367 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -30,6 +30,7 @@
 | calculate-digit-sum-of-a-string | Calculate Digit Sum of a String | Easy | java | [Problem](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | [Solution](./solutions/Easy/2243-calculate-digit-sum-of-a-string/solution.java) |
 | can-i-win | Can I Win | Medium | java | [Problem](https://leetcode.com/problems/can-i-win/) | [Solution](./solutions/Medium/0464-can-i-win/solution.java) |
 | check-if-all-as-appears-before-all-bs | Check if All A's Appears Before All B's | Easy | java | [Problem](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | [Solution](./solutions/Easy/2124-check-if-all-as-appears-before-all-bs/solution.java) |
+| check-if-an-original-string-exists-given-two-encoded-strings | Check if an Original String Exists Given Two Encoded Strings | Hard | java | [Problem](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | [Solution](./solutions/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/solution.java) |
 | check-if-string-is-a-prefix-of-array | Check If String Is a Prefix of Array | Easy | java | [Problem](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [Solution](./solutions/Easy/1961-check-if-string-is-a-prefix-of-array/solution.java) |
 | check-if-there-is-a-valid-parentheses-string-path | Check if There Is a Valid Parentheses String Path | Hard | java | [Problem](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | [Solution](./solutions/Hard/2267-check-if-there-is-a-valid-parentheses-string-path/solution.java) |
 | circle-and-rectangle-overlapping | Circle and Rectangle Overlapping | Medium | java | [Problem](https://leetcode.com/problems/circle-and-rectangle-overlapping/) | [Solution](./solutions/Medium/1401-circle-and-rectangle-overlapping/solution.java) |
