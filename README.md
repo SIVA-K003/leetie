@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 367 Solved
+## Progress Summary: 368 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -186,6 +186,7 @@
 | minimum-changes-to-make-k-semi-palindromes | Minimum Changes to Make K Semi-palindromes | Hard | java | [Problem](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | [Solution](./solutions/Hard/2911-minimum-changes-to-make-k-semi-palindromes/solution.java) |
 | minimum-cost-to-divide-array-into-subarrays | Minimum Cost to Divide Array Into Subarrays | Hard | java | [Problem](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | [Solution](./solutions/Hard/3500-minimum-cost-to-divide-array-into-subarrays/solution.java) |
 | minimum-days-to-score-exactly-n-points | Minimum Days to Score Exactly N Points | Medium | java | [Problem](https://leetcode.com/problems/minimum-days-to-score-exactly-n-points/) | [Solution](./solutions/Medium/4406-minimum-days-to-score-exactly-n-points/solution.java) |
+| minimum-deletions-for-at-most-k-distinct-characters | Minimum Deletions for At Most K Distinct Characters | Easy | java | [Problem](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Solution](./solutions/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/solution.java) |
 | minimum-increment-to-make-array-unique | Minimum Increment to Make Array Unique | Medium | java | [Problem](https://leetcode.com/problems/minimum-increment-to-make-array-unique/) | [Solution](./solutions/Medium/0945-minimum-increment-to-make-array-unique/solution.java) |
 | minimum-insertions-to-balance-a-parentheses-string | Minimum Insertions to Balance a Parentheses String | Medium | java | [Problem](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | [Solution](./solutions/Medium/1541-minimum-insertions-to-balance-a-parentheses-string/solution.java) |
 | minimum-moves-to-equal-array-elements | Minimum Moves to Equal Array Elements | Medium | java | [Problem](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [Solution](./solutions/Medium/0453-minimum-moves-to-equal-array-elements/solution.java) |
