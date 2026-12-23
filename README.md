@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 370 Solved
+## Progress Summary: 371 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -171,6 +171,7 @@
 | maximum-number-of-non-overlapping-substrings | Maximum Number of Non-Overlapping Substrings | Hard | java | [Problem](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) | [Solution](./solutions/Hard/1520-maximum-number-of-non-overlapping-substrings/solution.java) |
 | maximum-product-of-three-elements-after-one-replacement | Maximum Product of Three Elements After One Replacement | Medium | java | [Problem](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Solution](./solutions/Medium/3732-maximum-product-of-three-elements-after-one-replacement/solution.java) |
 | maximum-product-of-three-numbers | Maximum Product of Three Numbers | Easy | java | [Problem](https://leetcode.com/problems/maximum-product-of-three-numbers/) | [Solution](./solutions/Easy/0628-maximum-product-of-three-numbers/solution.java) |
+| maximum-product-of-two-elements-in-an-array | Maximum Product of Two Elements in an Array | Easy | java | [Problem](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | [Solution](./solutions/Easy/1464-maximum-product-of-two-elements-in-an-array/solution.java) |
 | maximum-product-subarray | Maximum Product Subarray | Medium | java | [Problem](https://leetcode.com/problems/maximum-product-subarray/) | [Solution](./solutions/Medium/0152-maximum-product-subarray/solution.java) |
 | maximum-score-of-non-overlapping-intervals | Maximum Score of Non-overlapping Intervals | Hard | java | [Problem](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/) | [Solution](./solutions/Hard/3414-maximum-score-of-non-overlapping-intervals/solution.java) |
 | maximum-subarray-with-equal-products | Maximum Subarray With Equal Products | Easy | java | [Problem](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | [Solution](./solutions/Easy/3411-maximum-subarray-with-equal-products/solution.java) |
