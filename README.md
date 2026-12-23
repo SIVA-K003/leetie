@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 371 Solved
+## Progress Summary: 372 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -279,6 +279,7 @@
 | simplified-fractions | Simplified Fractions | Medium | java | [Problem](https://leetcode.com/problems/simplified-fractions/) | [Solution](./solutions/Medium/1447-simplified-fractions/solution.java) |
 | single-number-ii | Single Number II | Medium | java | [Problem](https://leetcode.com/problems/single-number-ii/) | [Solution](./solutions/Medium/0137-single-number-ii/solution.java) |
 | smallest-index-with-digit-sum-equal-to-index | Smallest Index With Digit Sum Equal to Index | Easy | java | [Problem](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | [Solution](./solutions/Easy/3550-smallest-index-with-digit-sum-equal-to-index/solution.java) |
+| smallest-palindromic-rearrangement-i | Smallest Palindromic Rearrangement I | Medium | java | [Problem](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/) | [Solution](./solutions/Medium/3517-smallest-palindromic-rearrangement-i/solution.java) |
 | smallest-string-with-swaps | Smallest String With Swaps | Medium | java | [Problem](https://leetcode.com/problems/smallest-string-with-swaps/) | [Solution](./solutions/Medium/1202-smallest-string-with-swaps/solution.java) |
 | sort-characters-by-frequency | Sort Characters By Frequency | Medium | java | [Problem](https://leetcode.com/problems/sort-characters-by-frequency/) | [Solution](./solutions/Medium/0451-sort-characters-by-frequency/solution.java) |
 | sort-items-by-groups-respecting-dependencies | Sort Items by Groups Respecting Dependencies | Hard | java | [Problem](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | [Solution](./solutions/Hard/1203-sort-items-by-groups-respecting-dependencies/solution.java) |
